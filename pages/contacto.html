@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cause:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <title>Document</title>
+  </head>
+
+  <body>
+    <header>
+      <div class="div-logo">
+        <a class="logo" href="../index.html"
+          ><img src="../img/Logo.png" alt="Logo"
+        /></a>
+      </div>
+      <nav class="header-nav">
+        <ul>
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+          <!-- <li><a href="./carrito.html">Carrito</a></li> -->
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h1 class="titulo-contacto text-secondary">Contactanos</h1>
+      <form
+        class="form-contacto"
+        action="https://formspree.io/f/xgopdbeb"
+        method="POST"
+      >
+        <div class="grupo-input">
+          <label>
+            Tu mejor mail:
+            <input type="email" name="email" />
+          </label>
+        </div>
+        <div class="grupo-input">
+          <label>
+            Tu mensaje:
+            <textarea name="message"></textarea>
+          </label>
+        </div>
+
+        <button class="btn" type="submit">Enviar</button>
+      </form>
+    </main>
+
+    <footer>
+      <p>Sitio realizado por Lara para Talento Tech</p>
+      <nav>
+        <ul class="footer-list">
+          <li><img src="../img/whatsapp.png" alt="logo de whatsapp" /></li>
+          <li><img src="../img/instagram.png" alt="logo de instagram" /></li>
+        </ul>
+      </nav>
+    </footer>
+  </body>
+</html>
